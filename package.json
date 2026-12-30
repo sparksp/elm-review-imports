@@ -19,7 +19,7 @@
     "elm-review": "^2.13.5",
     "elm-tooling": "^1.21.0",
     "fs-extra": "^11.4.1",
-    "glob": "^15.0.9",
+    "glob": "^15.0.16",
     "npm-run-all-next": "^1.4.2"
   },
   "license": "MIT"
